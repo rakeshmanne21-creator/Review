@@ -1,0 +1,10 @@
+flask
+gunicorn
+mysql-connector-python
+numpy
+opencv-python-headless
+pandas
+qrcode
+pillow
+face-recognition
+dlib
